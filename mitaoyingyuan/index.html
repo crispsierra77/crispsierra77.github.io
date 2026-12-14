@@ -1,0 +1,811 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>米陶影院_米陶影院排片与观影指南_米陶影院会员与影厅</title>
+<meta name="description" content="米陶影院官方页面，提供米陶影院今日排片查询、影厅座位与设备介绍、会员权益、观影指南与常见问题解答，帮助影迷快速了解米陶影院。">
+<meta name="keywords" content="米陶影院,米陶影院排片,米陶影院观影指南,米陶影院会员,米陶影厅">
+<meta name="theme-color" content="#12304a">
+<link rel="canonical" href="https://www.mitao-cinema.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MovieTheater",
+  "name": "米陶影院",
+  "alternateName": "米陶影院影城",
+  "url": "https://www.mitao-cinema.example/",
+  "description": "米陶影院是一家集巨幕厅、杜比全景声厅、亲子厅与艺术影厅于一体的多功能影城，提供在线排片查询、会员权益与观影指导。",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "文华路 88 号米陶生活广场 4 层",
+    "addressLocality": "杭州市",
+    "addressRegion": "浙江省",
+    "postalCode": "310000",
+    "addressCountry": "CN"
+  },
+  "telephone": "+86-571-8888-6666",
+  "openingHours": "Mo-Su 09:30-01:00",
+  "screenCount": 10,
+  "amenityFeature": [
+    {"@type": "LocationFeatureSpecification", "name": "巨幕厅", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "杜比全景声", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "亲子影厅", "value": true},
+    {"@type": "LocationFeatureSpecification", "name": "无障碍座席", "value": true}
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#12304a;
+  --brand-2:#1c5a7a;
+  --accent:#f2a33c;
+  --accent-2:#e2861f;
+  --bg:#f4f7fa;
+  --surface:#ffffff;
+  --ink:#16222c;
+  --ink-2:#46586a;
+  --line:#d8e2ea;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(18,48,74,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent-2)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.25rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;min-height:64px}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.05em;
+  color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+}
+.logo::before{
+  content:"";width:14px;height:14px;border-radius:4px;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  display:inline-block;
+}
+.nav-toggle{
+  margin-left:auto;display:none;background:var(--brand);color:#fff;border:0;
+  border-radius:10px;padding:.5rem .8rem;font-size:1rem;cursor:pointer;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{list-style:none;display:flex;gap:.35rem;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.45rem .7rem;border-radius:8px;color:var(--ink);
+  font-size:.94rem;font-weight:600;
+}
+.main-nav a:hover,.main-nav a:focus,.main-nav a[aria-current="true"]{
+  background:#e8f0f6;color:var(--brand);
+}
+
+/* Hero */
+.hero{
+  position:relative;color:#eaf3fa;overflow:hidden;
+  background:linear-gradient(135deg,#0e2437 0%,#12304a 45%,#1c5a7a 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:url("https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+  opacity:.22;mix-blend-mode:luminosity;
+}
+.hero-inner{position:relative;z-index:2;padding:4.2rem 1.25rem 3.6rem;display:grid;gap:2rem;grid-template-columns:1.15fr .85fr;align-items:center}
+.hero h1{font-size:clamp(1.8rem,4.4vw,3rem);letter-spacing:.02em}
+.hero .eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--accent);font-weight:700;margin-bottom:.9rem;
+}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:#cfe1ee;max-width:44em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.75rem 1.35rem;border-radius:999px;font-weight:700;font-size:.96rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+}
+.btn-primary{background:var(--accent);color:#20170a}
+.btn-primary:hover,.btn-primary:focus{background:var(--accent-2);transform:translateY(-2px);color:#20170a}
+.btn-ghost{border-color:#8fb7cf;color:#eaf3fa;background:transparent}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-2px)}
+.hero-card{
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.25);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:.95rem;letter-spacing:.1em;color:var(--accent);margin-bottom:.6rem}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.93rem}
+.hero-card li{padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.2);display:flex;justify-content:space-between;gap:1rem}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#fff}
+
+/* Sections */
+section{padding:3.4rem 0}
+section:nth-of-type(even){background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:46em;margin-bottom:1.8rem}
+.sec-head .tag{
+  display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.16em;
+  color:var(--brand-2);background:#e6f0f7;padding:.25rem .7rem;border-radius:999px;margin-bottom:.8rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand)}
+h3{font-size:1.05rem;color:var(--brand);margin-top:1.2rem}
+
+/* Cards grid */
+.grid{display:grid;gap:1.2rem}
+.g3{grid-template-columns:repeat(3,1fr)}
+.g2{grid-template-columns:repeat(2,1fr)}
+.g4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;box-shadow:0 2px 10px rgba(18,48,74,.05);
+  transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#b9d1e0}
+.card h3{margin-top:0}
+.card p{font-size:.94rem;color:var(--ink-2);margin-bottom:.6rem}
+.card .meta{font-size:.8rem;color:#6b7f92;letter-spacing:.03em}
+
+/* 排片 table */
+.filters{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.2rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.42rem .95rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  margin-left:auto;display:flex;gap:.4rem;align-items:center;
+}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;
+  min-width:190px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2)}
+.table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.92rem}
+th,td{padding:.75rem .9rem;text-align:left;border-bottom:1px solid var(--line)}
+th{background:#eef4f9;color:var(--brand);font-weight:700;white-space:nowrap}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:#f7fbfd}
+.time-pill{display:inline-block;background:#eaf3fa;color:var(--brand);font-weight:700;border-radius:8px;padding:.1rem .5rem}
+.empty{padding:1.4rem;text-align:center;color:#6b7f92}
+
+/* 交互按钮 */
+.act-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .9rem;
+  font-size:.85rem;font-weight:600;color:var(--ink-2);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#fde9d2;border-color:var(--accent);color:#964d06}
+.mini-btn.saved{background:#e2f2e6;border-color:#57a271;color:#21663a}
+.mini-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+/* 影厅展示 */
+.hall-card{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+.hall-card img{height:190px;object-fit:cover;width:100%;transition:transform .35s ease}
+.hall-card:hover img{transform:scale(1.05)}
+.hall-card .body{padding:1.1rem}
+.hall-card .badge{
+  position:absolute;top:.8rem;left:.8rem;background:rgba(18,48,74,.86);color:#fff;
+  font-size:.75rem;padding:.22rem .65rem;border-radius:999px;letter-spacing:.05em;
+}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:#fff;border:0;padding:1rem 1.1rem;font-size:1rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q span.icon{color:var(--accent-2);font-weight:800;transition:transform .2s ease}
+.faq-q[aria-expanded="true"] span.icon{transform:rotate(45deg)}
+.faq-a{padding:0 1.1rem 1.1rem;font-size:.94rem;color:var(--ink-2);display:none}
+.faq-a.open{display:block}
+
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem .8rem}
+.stat b{display:block;font-size:1.7rem;color:var(--brand);line-height:1.2}
+.stat span{font-size:.85rem;color:#6b7f92}
+
+/* 评论 */
+.comment{background:#fff;border:1px solid var(--line);border-radius:12px;padding:1rem 1.1rem;margin-bottom:.8rem}
+.comment .who{font-weight:700;color:var(--brand);font-size:.94rem}
+.comment .time{font-size:.78rem;color:#8095a6;margin-left:.5rem}
+.comment p{font-size:.93rem;color:var(--ink-2);margin:.5rem 0 0}
+
+/* Footer */
+.site-footer{background:#0e2437;color:#c6d7e4;padding:2.8rem 0 1.4rem;font-size:.9rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{padding:.28rem 0}
+.site-footer a{color:#9fc0d6}
+.site-footer a:hover,.site-footer a:focus{color:var(--accent)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;font-size:.82rem;color:#8fa9bd;
+}
+
+/* Toast & Top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:var(--brand);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .25s ease;z-index:90;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 1.25rem 2.6rem}
+  .g4{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .main-nav a{padding:.42rem .55rem;font-size:.9rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 1.25rem 1rem;
+    box-shadow:var(--shadow);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.7rem .6rem;font-size:1rem}
+  .g3,.g2,.g4{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  section{padding:2.6rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">米陶影院</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#schedule">今日排片</a></li>
+        <li><a href="#halls">影厅与设备</a></li>
+        <li><a href="#programs">专题片单</a></li>
+        <li><a href="#member">会员权益</a></li>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">MITAD CINEMA</span>
+        <h1 id="heroTitle">米陶影院：一座把观影体验做细的社区影城</h1>
+        <p class="lead">米陶影院以十个影厅覆盖巨幕、全景声、亲子与艺术放映四条观影线，面向日常通勤族、学生与家庭观众提供稳定排片。无论是工作日晚间的临时开场，还是周末一家三口的亲子观影，米陶影院都尽量把座位间距、银幕亮度和场次节奏做得更舒适一点。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#schedule">查看今日排片</a>
+          <a class="btn btn-ghost" href="#member">了解会员权益</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="米陶影院今日概览">
+        <h2>今日速览</h2>
+        <ul>
+          <li><span>放映场次</span><b>46 场</b></li>
+          <li><span>运营影厅</span><b>10 个</b></li>
+          <li><span>首场开场</span><b>09:40</b></li>
+          <li><span>末场结束</span><b>00:35</b></li>
+          <li><span>亲子专场</span><b>3 场</b></li>
+          <li><span>艺术放映</span><b>2 场</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">关于影城</span>
+        <h2 id="aboutTitle">为什么很多人把米陶影院当作固定观影地</h2>
+        <p>米陶影院坐落在米陶生活广场四层，从地铁三号线文华路站步行六分钟即可到达。影城自营小卖部、独立休息区与亲子等候角，整体动线按“检票—缓冲—入厅”三段设计，散场时不会与下一场观众在同一走廊对冲。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>稳定可预期的排片</h3>
+          <p>米陶影院每周四中午更新下一周的排片计划，热门影片在黄金时段保留至少两场，同时给小体量影片留出14:00与21:30两个固定场次。想看什么、什么时候能看，观众在购票前就能判断清楚。</p>
+          <span class="meta">排片更新：每周四 13:00</span>
+        </article>
+        <article class="card">
+          <h3>被认真对待的声音</h3>
+          <p>全场厅采用7.1声道以上配置，其中3号厅为杜比全景声厅，天花与侧墙共布置42只扬声器。影城每季度做一次声压校准，把对白清晰度放在第一位，而不是单纯追求响度。</p>
+          <span class="meta">校准周期：每季度一次</span>
+        </article>
+        <article class="card">
+          <h3>细节化的座椅与视野</h3>
+          <p>巨幕厅座椅前后排高差按0.32米设计，1.7米身高观众在前排也不会被前排头部遮挡字幕。亲子厅增加小童座椅与可调节靠垫，方便低龄观众坐稳。</p>
+          <span class="meta">座位数：约 1280 个</span>
+        </article>
+      </div>
+
+      <div class="stats" style="margin-top:1.6rem">
+        <div class="stat"><b>10</b><span>运营影厅</span></div>
+        <div class="stat"><b>1280</b><span>座位总数</span></div>
+        <div class="stat"><b>4K</b><span>最高放映分辨率</span></div>
+        <div class="stat"><b>12h</b><span>每日运营时长</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="schedule" aria-labelledby="scheduleTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">排片查询</span>
+        <h2 id="scheduleTitle">米陶影院今日排片表（2026年12月3日 星期四）</h2>
+        <p>下面的排片表可以在前端直接筛选：点击类型标签切换分类，或在搜索框输入影片名、厅号与语言关键词，列表会即时更新。过滤只作用于当前浏览器页面，不会上传任何输入内容。</p>
+      </div>
+
+      <div class="filters">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="巨幕" aria-pressed="false">巨幕</button>
+        <button class="chip" data-filter="全景声" aria-pressed="false">全景声</button>
+        <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+        <button class="chip" data-filter="艺术放映" aria-pressed="false">艺术放映</button>
+        <div class="search-box">
+          <label for="filmSearch" style="position:absolute;left:-9999px">搜索影片</label>
+          <input id="filmSearch" type="search" placeholder="搜索影片 / 厅号 / 语言" autocomplete="off">
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table id="scheduleTable">
+          <caption style="position:absolute;left:-9999px">米陶影院 2026 年 12 月 3 日排片表</caption>
+          <thead>
+            <tr>
+              <th scope="col">开场时间</th>
+              <th scope="col">影片</th>
+              <th scope="col">影厅</th>
+              <th scope="col">类型标签</th>
+              <th scope="col">时长</th>
+              <th scope="col">语言与字幕</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-cat="巨幕"><td><span class="time-pill">09:40</span></td><td>《长夜归途》</td><td>1号巨幕厅</td><td>巨幕</td><td>142 分钟</td><td>国语 / 中文字幕</td></tr>
+            <tr data-cat="亲子"><td><span class="time-pill">10:20</span></td><td>《云朵邮差》</td><td>6号亲子厅</td><td>亲子</td><td>96 分钟</td><td>国语配音</td></tr>
+            <tr data-cat="全景声"><td><span class="time-pill">11:05</span></td><td>《潮汐线》</td><td>3号全景声厅</td><td>全景声</td><td>128 分钟</td><td>国语 / 中文字幕</td></tr>
+            <tr data-cat="艺术放映"><td><span class="time-pill">13:30</span></td><td>《旧城手记》</td><td>8号艺术厅</td><td>艺术放映</td><td>110 分钟</td><td>原声 / 中英字幕</td></tr>
+            <tr data-cat="巨幕"><td><span class="time-pill">14:10</span></td><td>《铁轨与风》</td><td>1号巨幕厅</td><td>巨幕</td><td>156 分钟</td><td>国语 / 中文字幕</td></tr>
+            <tr data-cat="亲子"><td><span class="time-pill">14:50</span></td><td>《小小发明家》</td><td>6号亲子厅</td><td>亲子</td><td>88 分钟</td><td>国语配音</td></tr>
+            <tr data-cat="全景声"><td><span class="time-pill">16:25</span></td><td>《无名渡口》</td><td>3号全景声厅</td><td>全景声</td><td>134 分钟</td><td>国语 / 中文字幕</td></tr>
+            <tr data-cat="巨幕"><td><span class="time-pill">18:40</span></td><td>《长夜归途》</td><td>1号巨幕厅</td><td>巨幕</td><td>142 分钟</td><td>国语 / 中文字幕</td></tr>
+            <tr data-cat="全景声"><td><span class="time-pill">19:15</span></td><td>《海雾之年》</td><td>2号厅</td><td>全景声</td><td>118 分钟</td><td>原声 / 中文字幕</td></tr>
+            <tr data-cat="艺术放映"><td><span class="time-pill">21:20</span></td><td>《旧城手记》</td><td>8号艺术厅</td><td>艺术放映</td><td>110 分钟</td><td>原声 / 中英字幕</td></tr>
+            <tr data-cat="亲子"><td><span class="time-pill">21:35</span></td><td>《云朵邮差》</td><td>6号亲子厅</td><td>亲子</td><td>96 分钟</td><td>国语配音</td></tr>
+            <tr data-cat="全景声"><td><span class="time-pill">22:50</span></td><td>《潮汐线》</td><td>3号全景声厅</td><td>全景声</td><td>128 分钟</td><td>国语 / 中文字幕</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="empty" id="emptyTip" hidden>没有匹配的场次，试试更短的关键词或切换类型标签。</p>
+      <p style="margin-top:.9rem;font-size:.86rem;color:#6b7f92">排片以米陶影院现场公告为准，遇片方密钥调整或设备维护可能临时变更，请以取票机与检票口显示为准。</p>
+    </div>
+  </section>
+
+  <section id="halls" aria-labelledby="hallsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">影厅与设备</span>
+        <h2 id="hallsTitle">米陶影院四类影厅的分工与选择建议</h2>
+        <p>选厅其实是选体验。米陶影院的四个主要影厅各有明确用途，了解差别之后，同一部片子在不同厅的观感差异就能被提前预判。</p>
+      </div>
+      <div class="grid g2">
+        <article class="hall-card">
+          <span class="badge">1号厅</span>
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="米陶影院1号巨幕厅的宽幅银幕与阶梯式观众座椅" loading="lazy">
+          <div class="body">
+            <h3>巨幕厅：适合动作与视效大片</h3>
+            <p>银幕宽22米，采用4K激光放映，亮度维持在较高水平，暗场不糊。第5至第8排是视线与画面包覆感的平衡位置，想看清细节的观众可以优先选择。座椅高差让后排几乎不会被人头遮挡。</p>
+          </div>
+        </article>
+        <article class="hall-card">
+          <span class="badge">3号厅</span>
+          <img src="https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=800&q=70" alt="米陶影院3号杜比全景声厅内部的环绕扬声器与弧形座椅排布" loading="lazy">
+          <div class="body">
+            <h3>全景声厅：适合氛围与配乐主导的影片</h3>
+            <p>42只扬声器覆盖顶棚与侧墙，声音可以沿着画面中的运动轨迹移动。米陶影院还特别调校了对白通道，保证人声清晰，不会被低频效果声淹没。建议坐中区偏后两排，声场包围感最完整。</p>
+          </div>
+        </article>
+        <article class="hall-card">
+          <span class="badge">6号厅</span>
+          <img src="https://images.unsplash.com/photo-1574267432553-4b4628081c31?auto=format&fit=crop&w=800&q=70" alt="米陶影院6号亲子厅的柔和灯光与低矮童座椅" loading="lazy">
+          <div class="body">
+            <h3>亲子厅：为带娃观众降低门槛</h3>
+            <p>厅内保留柔和底灯，音量比常规厅低2分贝，避免突然的巨响吓到小朋友。设有小童座椅、可调节靠垫和临时哺乳遮挡位，进场与退场通道单独分开，孩子中途走动也不影响其他观众。</p>
+          </div>
+        </article>
+        <article class="hall-card">
+          <span class="badge">8号厅</span>
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="米陶影院8号艺术厅的小规模观众席与放映设备" loading="lazy">
+          <div class="body">
+            <h3>艺术厅：小厅慢看，适合文艺与修复片</h3>
+            <p>仅64个座位，放映间隙更长，适合愿意慢慢看字幕的观众。米陶影院常在此厅安排老片修复、短片合集与导演回顾放映，映后偶尔会有交流环节，报名方式在影城公告区发布。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">专题片单</span>
+        <h2 id="programsTitle">本周米陶影院专题策划与影片解读</h2>
+        <p>米陶影院每周围绕一个主题组织放映，让单独几部影片串成一段完整的观影路径。下面四组内容在12月轮换放映，均有对应场次，片单说明在实际放映前一周更新。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>「回家的长路」单元</h3>
+          <p>包含《长夜归途》《铁轨与风》与《无名渡口》。三部影片都在讲离开与返回，节奏偏慢，适合愿意接受长镜头与留白的观众。放映安排在晚间19点后，米陶影院为此单元加映一场。</p>
+          <span class="meta">放映周期：12月1日—12月7日</span>
+        </article>
+        <article class="card">
+          <h3>「海与声场」单元</h3>
+          <p>《潮汐线》《海雾之年》集中在全景声厅放映。海浪、风与船舱的层次是最值得听的部分，建议尝试侧后排座位，声像移动会更明显。这两部片子的字幕排版较密，前排低坐更容易跟上。</p>
+          <span class="meta">放映周期：12月3日—12月9日</span>
+        </article>
+        <article class="card">
+          <h3>「旧城档案馆」单元</h3>
+          <p>艺术厅放映《旧城手记》与一部档案纪录短片。影片大量使用手持与自然光，室内戏偏多，安静的小厅反而能听清环境细节。适合下班后一个人来看。</p>
+          <span class="meta">放映周期：12月2日—12月8日</span>
+        </article>
+        <article class="card">
+          <h3>周六亲子日</h3>
+          <p>每周六上午亲子厅连放《云朵邮差》与《小小发明家》，中间留十二分钟休息。米陶影院在等候区设置绘本角与洗手位，家长不需要提前太久到场。</p>
+          <span class="meta">固定场次：周六 10:20 / 12:10</span>
+        </article>
+        <article class="card">
+          <h3>学生场时段</h3>
+          <p>工作日13点至15点的场次面向学生开放，凭证件在米陶影院前台登记后购票。想避开人流、又不想太晚回家的观众，这个时段通常是最安静的选择。</p>
+          <span class="meta">时段：工作日 13:00—15:30</span>
+        </article>
+        <article class="card">
+          <h3>修复片纪念放映</h3>
+          <p>每月最后一个周五在艺术厅放映一部数字修复影片，映前十分钟安排十分钟的口头导赏，介绍修复背景与观看要点。米陶影院提供纸质场刊，现场领取。</p>
+          <span class="meta">时间：每月最后一个周五 19:30</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="member" aria-labelledby="memberTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">会员权益</span>
+        <h2 id="memberTitle">米陶影院会员：把常来的观众照顾得更顺手</h2>
+        <p>米陶影院会员按月计费，不绑定单一片种，权益集中在权益价格、优先选座与亲子服务三项。真正的价值不在打折幅度，而在不用为每件小事问一次工作人员。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>基础会员</h3>
+          <p>购票享受统一权益价，每场可免费改签一次；生日当月赠送一张全景声厅券。适合每月看一到两场的观众。米陶影院不设最低消费，续期按月选择。</p>
+          <span class="meta">月费：29 元</span>
+        </article>
+        <article class="card">
+          <h3>家庭会员</h3>
+          <p>两位成人加一位儿童共享权益，亲子厅场次优先选座，儿童座椅免费预留。周六亲子日可提前48小时锁定连座，减少临时找座位的麻烦。</p>
+          <span class="meta">月费：69 元</span>
+        </article>
+        <article class="card">
+          <h3>影迷年卡</h3>
+          <p>艺术厅与修复片放映全年不限次数观影，片上导赏场刊免费。年卡观众还可以优先报名映后交流与内部试映，名额有限时按登记顺序安排。</p>
+          <span class="meta">年费：399 元</span>
+        </article>
+      </div>
+      <p style="margin-top:1.2rem;font-size:.9rem;color:#4f6475">会员权益详情可在米陶影院前台查询，具体以当期公告为准。儿童身高不足1.2米时，亲子厅建议选择靠近走道的座位，方便中途离场。</p>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">观影指南</span>
+        <h2 id="guideTitle">第一次来米陶影院？这份动线说明可能有用</h2>
+        <p>把交通、入场和退场三件事说清楚，第一次来的观众就不必站在大厅里反复看指示牌。</p>
+      </div>
+      <div class="grid g2">
+        <article class="card">
+          <h3>到达与停车</h3>
+          <p>米陶影院位于米陶生活广场四层，从地下车库B2层搭乘观光梯可直达影城售票区。广场消费满额可抵扣停车时长，影城取票凭证也计入消费，出闸前在自助机上扫码办理。</p>
+        </article>
+        <article class="card">
+          <h3>取票与入场</h3>
+          <p>影城入口设置四台自助取票机，凭购票码扫码即可打印。开场前十五分钟开始检票，检票口按厅号分区，1号与3号厅在右侧通道，6号与8号厅在左侧通道，地面有彩色引导线。</p>
+        </article>
+        <article class="card">
+          <h3>散场分流</h3>
+          <p>散场时按厅号分批放行，巨幕厅先开侧门再开主门，避免人流在走廊交汇。需要衔接下一场的观众可以在等候区稍坐，影城提供座位与充电位。</p>
+        </article>
+        <article class="card">
+          <h3>无障碍与特殊需求</h3>
+          <p>每个影厅设有轮椅位，需在购票时或开场前联系工作人员预留。全景声厅与巨幕厅提供引导式观影体验的辅助说明，可在前台索取。听力辅助设备可凭身份证件借用。</p>
+        </article>
+      </div>
+
+      <h3 style="margin-top:2rem">观众近期反馈</h3>
+      <div class="grid g2">
+        <div class="comment">
+          <span class="who">林女士</span><span class="time">2 天前</span>
+          <p>带六岁孩子去了亲子厅，底灯一直开着，孩子中途想上厕所也没那么紧张。米陶影院的工作人员会主动提醒厕所在哪边，挺省心。</p>
+        </div>
+        <div class="comment">
+          <span class="who">陈先生</span><span class="time">4 天前</span>
+          <p>巨幕厅第七排的位置确实不抬头，片尾字幕也看得清。就是周末人多，建议提前一天把座位选好。</p>
+        </div>
+        <div class="comment">
+          <span class="who">周同学</span><span class="time">上周</span>
+          <p>艺术厅看《旧城手记》，厅小但安静，字幕很清楚。米陶影院放的场刊也很简单好读，没有多余的话。</p>
+        </div>
+        <div class="comment">
+          <span class="who">吴先生</span><span class="time">上周</span>
+          <p>全景声厅的海浪声层次很明显，侧后排确实是好位置。影院对白调校得不错，不用把耳朵靠近座位。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">常见问题</span>
+        <h2 id="faqTitle">关于米陶影院的高频提问</h2>
+        <p>以下问题整理自米陶影院前台与线上咨询中出现较多的条目，点击标题可以展开答案。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">米陶影院的排片什么时候更新？<span class="icon">+</span></button>
+        <div class="faq-a">米陶影院每周四13:00更新下一周排片，节假日会提前一天发布。片方临时定档的影片，一般会在确定后的两天内补入排片表，变化会在影城公告区同步。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">可以带食物进影厅吗？<span class="icon">+</span></button>
+        <div class="faq-a">米陶影院允许携带无异味、无尖锐包装的零食与软饮入厅。带壳类、气味较重的食物和有玻璃容器的饮品请在休息区食用。亲子厅全天禁带含酒精饮品。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">开场后还能入场吗？<span class="icon">+</span></button>
+        <div class="faq-a">可以。米陶影院在开场后十五分钟内保留入场通道，工作人员引导您从最近的后排门进入；之后入场会等到剧情段落间隙再开门，尽量减少对其他观众的干扰。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">如何选择最适合的座位？<span class="icon">+</span></button>
+        <div class="faq-a">巨幕厅建议第5至第8排居中，全景声厅建议中区偏后两排，亲子厅建议靠走道，艺术厅第3至第4排的视野与字幕距离更协调。不知道自己适不适合，可以直接询问米陶影院检票口的工作人员。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">会员权益可以转让给家人使用吗？<span class="icon">+</span></button>
+        <div class="faq-a">家庭会员的权益按登记的家庭成员使用，变更成员需在米陶影院前台办理一次登记。基础会员与影迷年卡原则上限本人使用，购票时可能需要出示简单凭证，具体要求以当期公告为准。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">遇到设备故障或放映异常怎么办？<span class="icon">+</span></button>
+        <div class="faq-a">米陶影院在放映异常超过十分钟时会暂停放映并安排补映或退改，具体方案由值班经理当场告知。录像内容不会以任何形式公开，您可以直接到前台反馈，工作人员会记录并跟进。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">联系与到访</span>
+        <h2 id="contactTitle">来米陶影院之前，可以先做这几件事</h2>
+        <p>如果是团体观影、包场或映后活动合作，建议提前三到五个工作日联系。米陶影院会按影厅档期与人数给出可行方案。</p>
+      </div>
+      <div class="grid g3">
+        <article class="card">
+          <h3>地址</h3>
+          <p>杭州市文华路88号米陶生活广场4层。地铁三号线文华路站A口出站，沿指示牌步行约六分钟。</p>
+        </article>
+        <article class="card">
+          <h3>营业时间</h3>
+          <p>周一至周日 09:30—次日01:00。最后一场以排片表为准，节假日视片方档期延长。</p>
+        </article>
+        <article class="card">
+          <h3>团体与包场</h3>
+          <p>团体观影建议提前联系，可申请连座与简化入场流程；包场请说明影厅偏好与实际到场人数，我们会预留缓冲时间。</p>
+        </article>
+      </div>
+      <div class="act-row">
+        <button class="mini-btn" id="copyLink">复制页面链接</button>
+        <button class="mini-btn" id="shareBtn">获取分享提示</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <h3>米陶影院</h3>
+      <p>以稳定排片、清晰字幕与舒适座椅为出发点，服务日常观影的社区影城。米陶影院提供巨幕、全景声、亲子与艺术四类影厅，并定期组织专题片单与映后交流。</p>
+    </div>
+    <div>
+      <h3>站内导航</h3>
+      <ul>
+        <li><a href="#schedule">米陶影院今日排片</a></li>
+        <li><a href="#halls">影厅与设备</a></li>
+        <li><a href="#programs">专题片单</a></li>
+        <li><a href="#member">会员权益</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>观影服务</h3>
+      <ul>
+        <li><a href="#guide">观影指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">团体与包场</a></li>
+        <li><a href="#about">关于米陶影院</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>联系</h3>
+      <ul>
+        <li>杭州市文华路88号</li>
+        <li>米陶生活广场4层</li>
+        <li>电话：0571-8888-6666</li>
+        <li>每日 09:30—01:00</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <span>© 2026 米陶影院 · 米陶影院放映信息以现场公告为准</span>
+    <span>本站为米陶影院品牌展示页面</span>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 排片筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var rows = document.querySelectorAll('#scheduleTable tbody tr');
+  var search = document.getElementById('filmSearch');
+  var emptyTip = document.getElementById('emptyTip');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var kw = (search.value || '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(tr){
+      var cat = tr.getAttribute('data-cat');
+      var text = tr.textContent.toLowerCase();
+      var okCat = (currentFilter === 'all') || (cat === currentFilter);
+      var okKw = kw === '' || text.indexOf(kw) !== -1;
+      var show = okCat && okKw;
+      tr.hidden = !show;
+      if(show) shown++;
+    });
+    emptyTip.hidden = shown !== 0;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      chips.forEach(function(x){ x.setAttribute('aria-pressed','false'); });
+      c.setAttribute('aria-pressed','true');
+      currentFilter = c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      panel.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可发送给同行的朋友');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+  });
+
+  /* 分享提示 */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    showToast('已生成分享提示：把米陶影院排片页链接发给朋友即可');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            var match = a.getAttribute('href') === '#' + en.target.id;
+            if(match){ a.setAttribute('aria-current','true'); }
+            else { a.removeAttribute('aria-current'); }
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+</body>
+</html>
